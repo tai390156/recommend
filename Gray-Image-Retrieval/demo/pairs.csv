@@ -1,0 +1,4 @@
+query,ref,dist
+/home/taisei/research/Gray-Image-Retrieval/demo/test/imgs/3040_class_0_region.png,demo/ImageNet/images_det_val/ILSVRC2012_val_00046043.JPEG,0.000008
+/home/taisei/research/Gray-Image-Retrieval/demo/test/imgs/3040_class_1_region.png,demo/ImageNet/images_det_val/ILSVRC2012_val_00006923.JPEG,0.000013
+/home/taisei/research/Gray-Image-Retrieval/demo/test/imgs/ILSVRC2012_val_00045007_gray.JPEG,demo/ImageNet/images_det_val/ILSVRC2012_val_00045007.JPEG,0.000000

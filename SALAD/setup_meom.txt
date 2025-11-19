@@ -1,0 +1,24 @@
+https://github.com/MaticFuc/SALAD
+
+###　環境構築手順
+
+git clone https://github.com/MaticFuc/SALAD
+cd SALAD
+
+conda create -n SALAD python=3.10 pip
+conda activate SALAD
+
+pip install torch torchvision --extra-index-url https://download.pytorch.org/whl/cu122
+pip install opencv-python
+pip install segment-anything
+pip install segment-anything-hq
+pip install scikit-learn
+pip install timm
+pip install positional-encodings
+pip install imgaug
+pip install numpy==1.26
+pip install pandas
+
+#####マスク画像出力手順
+①mask.sh内の指定ファイルをマスク化したい画像の名前に変更する
+②bash mask.sh 

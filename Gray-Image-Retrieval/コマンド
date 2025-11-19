@@ -1,0 +1,12 @@
+python test_faiss.py   --in_path    demo/test/imgs/   --out_path   demo/test/pairs/   --model_path model/vgg_19_gray_bn/   --imagenet_path demo/ImageNet/   --gpu_id 0
+
+
+
+
+
+# バックスラッシュ（\）を使うと、1行のコマンドを複数行に分けて書くことができます
+python test_faiss.py \
+    --in_path  [入力するフォルダのパスを指定]\
+    --out_path [結果を保存するフォルダのパスを指定] \
+    --model_path [使用するモデルファイル（.pth や .pt など）のパスを指定] \
+    --imagenet_path [ImageNetデータセットのパスを指定]

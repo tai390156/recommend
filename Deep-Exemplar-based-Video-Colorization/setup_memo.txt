@@ -1,0 +1,18 @@
+Deep Exemplar-based Video Colorization Setup memo
+
+https://github.com/zhangmozhe/Deep-Exemplar-based-Video-Colorization
+
+1. git clone
+git clone https://github.com/zhangmozhe/Deep-Exemplar-based-Video-Colorization.git
+
+2. prepare environment
+conda create -n ColorVid python=3.8 # 3.8でも動いた
+conda activate ColorVid
+pip install ** # requirements.txtのモジュールをバージョン指定なしでインストール（指定するとエラーでた）
+
+3. download pretrained models and weight
+
+4. run test.py
+python test.py --clip_path ./sample_videos/clips/v32 \
+               --ref_path ./sample_videos/ref/v32 \
+               --output_path ./sample_videos/output
